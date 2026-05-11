@@ -1,4 +1,4 @@
-#LLM Fine-tuning Workshop
+# LLM Fine-tuning Workshop
 
 > **QLoRA fine-tuning sprint: 4-bit quantization + LoRA on a medical AI assistant, with LLM-as-Judge evaluation and GGUF export.**
 
