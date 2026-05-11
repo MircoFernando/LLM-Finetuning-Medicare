@@ -1,4 +1,4 @@
-# Week 02: LLM Fine-tuning Workshop
+#LLM Fine-tuning Workshop
 
 > **QLoRA fine-tuning sprint: 4-bit quantization + LoRA on a medical AI assistant, with LLM-as-Judge evaluation and GGUF export.**
 
@@ -8,7 +8,7 @@
 
 ---
 
-## What You'll Build
+## What I have Build
 
 - Baseline inference on a pretrained instruction-tuned model
 - QLoRA fine-tuning (4-bit quantization + Low-Rank Adaptation) on medical instruction data
@@ -22,11 +22,7 @@
 
 | Resource | Description |
 |----------|-------------|
-| `llm finetuning workshop.ipynb` | Interactive workshop template (fill in as you go) |
-| `llm finetuning full workshop - completed.ipynb` | Completed reference notebook |
-| `week 02 - LLM Finetuning Workshop - Guide.pdf` | PDF walkthrough and guide |
-
-This is a **3-hour hands-on sprint** — start with the template notebook and use the completed version as reference.
+| `llm finetuning workshop.ipynb` | Interactive workshop template|
 
 ---
 
@@ -62,7 +58,7 @@ jupyter notebook
 
 ## Workshop Sections
 
-| # | Section | What You'll Do |
+| # | Section |
 |---|---------|----------------|
 | 1 | Environment setup | GPU check, seeds, Hugging Face login |
 | 2 | Configuration | Single source of truth for all hyperparameters |
@@ -76,7 +72,7 @@ jupyter notebook
 
 ---
 
-## Key Concepts
+## Key Concepts I have Learned
 
 - **QLoRA**: Combines 4-bit quantization (NF4) with Low-Rank Adaptation — fine-tune large models on consumer GPUs
 - **LoRA**: Adds small trainable rank-decomposition matrices to frozen model weights
@@ -98,4 +94,5 @@ jupyter notebook
 
 ---
 
+## Thanks to Zuu crew
 **Contact:** hi@zuucrew.ai · *Built with Zuu Crew*
